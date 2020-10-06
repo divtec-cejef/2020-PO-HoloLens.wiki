@@ -25,9 +25,21 @@ Après les portes ouvertes, nous avons dû utiliser les documentations technique
   - [SDK Windows 10.0.17763.0](https://developer.microsoft.com/en-us/windows/downloads/sdk-archive/)
 - [Visual Studio Community 2017](https://my.visualstudio.com/Downloads?q=visual%20studio%202017&wt.mc_id=o~msft~vscom~older-downloads) (Il faut se connecter avec son compte **Microsoft**)
 
-## Configuration dans Unity
+## Configuration
+### Unity
 1. Ouvrir l'onglet ***file*** > ***Build Settings***
 2. Sélectionner le **SDK** et la version de **Visual Studio** installé
 3. Cliquer sur ***Build***
 4. Dans le dossier généré > ouvrir le fichier **.sln** > sélectionner **Release** / **x86** / **Device**
 5. Clic droit dans la fenêtre du fichier > ***Déployer***
+
+### Player Settings
+1. Dans ***file*** > **Build Settings**
+2. Cliquer sur ***Player Settings***
+3. Dans ***Publishing Settings*** > activer la capacité ***Bluetooth*** et ***SpatialPerception***
+4. Dans ***XR Settings*** > activer ***Virtual Reality Supported***
+
+### Camera
+1. Paramètre ***Clear Flags*** > ***Solid Color***
+2. Paramètre ***Background*** > ***NOIR***
+3. Paramètre ***Clipping Planes Near*** > ***0.85***

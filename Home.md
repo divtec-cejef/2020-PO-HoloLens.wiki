@@ -57,3 +57,6 @@ Après les portes ouvertes, nous avons dû utiliser les documentations technique
 4. Sélectionner le Material
 5. Dans l'onglet ***Inspector*** > Choisir la couleur
 6. Glisser le Material sur l'objet 3D en question
+
+## Résultat
+Dans le dossier sources du dépôt se trouve une vidéo qui représente notre résultat final.

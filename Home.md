@@ -43,3 +43,17 @@ Après les portes ouvertes, nous avons dû utiliser les documentations technique
 1. Paramètre ***Clear Flags*** > ***Solid Color***
 2. Paramètre ***Background*** > ***NOIR***
 3. Paramètre ***Clipping Planes Near*** > ***0.85***
+
+## Création d'un objet 3D
+1. Clic droit sur ***SampleScene***
+2. Entrer dans le menu ***GameObject***
+3. Entrer dans le menu ***3D Object***
+4. Choisir l'objet (Cube)
+
+## Ajouter une couleur
+1. Créer un nouveau dossier dans les ***Assets***
+2. Dans le dossier créé > Clic droit > ***Create*** > ***Material***
+3. Nommer le Material
+4. Sélectionner le Material
+5. Dans l'onglet ***Inspector*** > Choisir la couleur
+6. Glisser le Material sur l'objet 3D en question

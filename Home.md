@@ -6,6 +6,8 @@ Après les portes ouvertes, nous avons dû utiliser les documentations technique
 
 ![](https://vbandidotnet.files.wordpress.com/2015/12/hololens.png?w=1108&h=728&crop=1)
 
+------
+
 ## Matériel
 - Microsoft HoloLens 
 - Moniteur

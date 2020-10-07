@@ -92,4 +92,4 @@ Après les portes ouvertes, nous avons dû utiliser les documentations technique
 
 ## Résultat
 Dans le dossier source du dépôt se trouve une vidéo qui représente notre résultat final.
-L'exécutable est également disponible dans ce même dossier source
+L'exécutable est également disponible dans ce même dossier source.

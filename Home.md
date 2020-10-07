@@ -57,6 +57,8 @@ Après les portes ouvertes, nous avons dû utiliser les documentations technique
 
 4. Dans ***XR Settings*** > activer ***Virtual Reality Supported***
 
+![](https://github.com/divtec-cejef/2020-PO-HoloLens/blob/main/img/player_settings_2.png)
+
 ### Camera
 1. Paramètre ***Clear Flags*** > ***Solid Color***
 2. Paramètre ***Background*** > ***NOIR***

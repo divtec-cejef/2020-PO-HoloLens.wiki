@@ -11,6 +11,7 @@
   * [Camera](https://github.com/divtec-cejef/2020-PO-HoloLens/wiki#camera)
 * [Création d'un objet 3D](https://github.com/divtec-cejef/2020-PO-HoloLens/wiki#création-dun-objet-3d)
 * [Ajouter une couleur](https://github.com/divtec-cejef/2020-PO-HoloLens/wiki#ajouter-une-couleur)
+* [Résultat](https://github.com/divtec-cejef/2020-PO-HoloLens/wiki#résultat)
 
 ## Introduction
 HoloLens est une technologie créée par Microsoft. Elle permet un affichage en réalité augmentée au travers d'un casque.

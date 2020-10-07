@@ -91,4 +91,5 @@ Après les portes ouvertes, nous avons dû utiliser les documentations technique
 6. Glisser le Material sur l'objet 3D en question
 
 ## Résultat
-Dans le dossier sources du dépôt se trouve une vidéo qui représente notre résultat final.
+Dans le dossier source du dépôt se trouve une vidéo qui représente notre résultat final.
+L'exécutable est également disponible dans ce même dossier source

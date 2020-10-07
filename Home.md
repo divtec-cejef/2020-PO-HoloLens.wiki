@@ -17,8 +17,6 @@
 HoloLens est une technologie créée par Microsoft. Elle permet un affichage en réalité augmentée au travers d'un casque.
 Après les portes ouvertes, nous avons dû utiliser les documentations technique d'un autre groupe et créé un petit projet de base afin de vérifier que la documentation soit assez complète.
 
-------
-
 ![](https://vbandidotnet.files.wordpress.com/2015/12/hololens.png?w=1108&h=728&crop=1)
 
 ------
@@ -48,6 +46,8 @@ Après les portes ouvertes, nous avons dû utiliser les documentations technique
 
 ![](https://github.com/divtec-cejef/2020-PO-HoloLens/blob/main/img/d%C3%A9ployement_solution.png)
 
+------
+
 ### Player Settings
 1. Dans ***file*** > **Build Settings**
 2. Cliquer sur ***Player Settings***
@@ -55,9 +55,13 @@ Après les portes ouvertes, nous avons dû utiliser les documentations technique
 
 ![](https://github.com/divtec-cejef/2020-PO-HoloLens/blob/main/img/player_settings.png)
 
+------
+
 4. Dans ***XR Settings*** > activer ***Virtual Reality Supported***
 
 ![](https://github.com/divtec-cejef/2020-PO-HoloLens/blob/main/img/player_settings_2.png)
+
+------
 
 ### Camera
 1. Paramètre ***Clear Flags*** > ***Solid Color***
@@ -66,6 +70,8 @@ Après les portes ouvertes, nous avons dû utiliser les documentations technique
 
 ![](https://github.com/divtec-cejef/2020-PO-HoloLens/blob/main/img/parametres_camera.png)
 
+------
+
 ## Création d'un objet 3D
 1. Clic droit sur ***SampleScene***
 2. Entrer dans le menu ***GameObject***
@@ -73,6 +79,8 @@ Après les portes ouvertes, nous avons dû utiliser les documentations technique
 4. Choisir l'objet (Cube)
 
 ![](https://github.com/divtec-cejef/2020-PO-HoloLens/blob/main/img/creation_objet_3d.png)
+
+------
 
 ## Ajouter une couleur
 1. Créer un nouveau dossier dans les ***Assets***

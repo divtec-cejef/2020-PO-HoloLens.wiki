@@ -1,16 +1,16 @@
 # Projet de base utilisant la technologie "HoloLens"
 
 ## Table des matières
-*Introduction
-*Matériel
-*Environnement de développement
-*Installation
-*Configuration
-**Unity
-**Player Settings
-**Camera
-*Création d'un objet 3D
-*Ajouter une couleur
+* Introduction
+* Matériel
+* Environnement de développement
+* Installation
+* Configuration
+** Unity
+** Player Settings
+** Camera
+* Création d'un objet 3D
+* Ajouter une couleur
 
 ## Introduction
 HoloLens est une technologie créée par Microsoft. Elle permet un affichage en réalité augmentée au travers d'un casque.

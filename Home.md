@@ -52,6 +52,9 @@ Après les portes ouvertes, nous avons dû utiliser les documentations technique
 1. Dans ***file*** > **Build Settings**
 2. Cliquer sur ***Player Settings***
 3. Dans ***Publishing Settings*** > activer la capacité ***Bluetooth*** et ***SpatialPerception***
+
+![](https://github.com/divtec-cejef/2020-PO-HoloLens/blob/main/img/player_settings.png)
+
 4. Dans ***XR Settings*** > activer ***Virtual Reality Supported***
 
 ### Camera

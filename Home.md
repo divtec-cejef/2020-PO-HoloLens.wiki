@@ -72,6 +72,8 @@ Après les portes ouvertes, nous avons dû utiliser les documentations technique
 3. Entrer dans le menu ***3D Object***
 4. Choisir l'objet (Cube)
 
+![](https://github.com/divtec-cejef/2020-PO-HoloLens/blob/main/img/creation_objet_3d.png)
+
 ## Ajouter une couleur
 1. Créer un nouveau dossier dans les ***Assets***
 2. Dans le dossier créé > Clic droit > ***Create*** > ***Material***

@@ -6,9 +6,9 @@
 * Environnement de développement
 * Installation
 * Configuration
-** Unity
-** Player Settings
-** Camera
+  * Unity
+  * Player Settings
+  * Camera
 * Création d'un objet 3D
 * Ajouter une couleur
 

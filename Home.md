@@ -46,6 +46,8 @@ Après les portes ouvertes, nous avons dû utiliser les documentations technique
 4. Dans le dossier généré > ouvrir le fichier **.sln** > sélectionner **Release** / **x86** / **Device**
 5. Clic droit dans la fenêtre du fichier > ***Déployer***
 
+![](https://github.com/divtec-cejef/2020-PO-HoloLens/blob/main/img/d%C3%A9ployement_solution.png)
+
 ### Player Settings
 1. Dans ***file*** > **Build Settings**
 2. Cliquer sur ***Player Settings***

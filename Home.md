@@ -64,6 +64,8 @@ Après les portes ouvertes, nous avons dû utiliser les documentations technique
 2. Paramètre ***Background*** > ***NOIR***
 3. Paramètre ***Clipping Planes Near*** > ***0.85***
 
+![](https://github.com/divtec-cejef/2020-PO-HoloLens/blob/main/img/parametres_camera.png)
+
 ## Création d'un objet 3D
 1. Clic droit sur ***SampleScene***
 2. Entrer dans le menu ***GameObject***
